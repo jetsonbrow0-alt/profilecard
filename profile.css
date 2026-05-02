@@ -1,0 +1,106 @@
+
+*{ 
+    margin: 0;
+    padding: 0;
+}
+    
+
+body{
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.profilecard{
+    border-radius: 5%;
+  padding: 25px;
+    max-width: 370px;
+    width: 100%;
+    background-color:aqua;
+    box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+}
+img{
+    
+   width: 100%;
+   height: 100%;
+   object-fit: cover;
+   border-radius: 50%;
+   
+   
+}
+.image{
+    display: relative;
+    width: 150px;
+    height: 150px;
+    justify-content: center;
+    border-radius: 50%;
+    background-color: rgb(234, 234, 240);
+    padding: 5px;
+   
+
+
+}
+.name{
+margin-bottom: 2px;
+}
+.job{
+    margin-top: 2px;
+}
+.mediaimages{
+    width: 40px;
+    height: 40px;
+    background-color: white;
+    border-radius: 50%;
+    margin-top: 4px;
+    margin-right: 4px;
+}
+.mediaimg{
+    width: 40px;
+    height: 40px;
+    display: block;
+
+}
+.media{
+    display:flex;
+    width: 200px;
+    align-items:center;
+        justify-content: center;
+        justify-content: space-between;
+}
+.button{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    justify-content: space-evenly;
+    margin-top: 10px;
+}
+button{
+    background-color: azure;
+    width: 120px;
+    border: none;
+    border-radius: 10px;
+    height: 30px;
+    font-weight: 600;
+    box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+    cursor: pointer;
+    transition: 0.3s;
+}
+button:hover{
+    background-color: rgb(171, 172, 172);
+}
+.follow{
+    background-color:#1877F2;
+    color: white;
+   
+}
+.sub{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    justify-content: space-between;
+    
+    margin-top: 10px;
+}
+svg{
+    fill: black;
+}
